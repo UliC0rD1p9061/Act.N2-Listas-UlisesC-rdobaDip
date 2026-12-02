@@ -1,9 +1,118 @@
+
 *{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0px;
+  font-family: "Varela Round", sans-serif;
+  font-style: normal;
+}
+
+body {
+  background-color: #F5ECDF;
+  color: #49382D;
+}
+
+header {
+  height: 75px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+
+  input {
+      width: 58%;
+      height: 45px;
+      border: none;
+      font-size: 1.4rem;
+      padding: 10px;
+      border-radius: 8px;
+      background-color: #FFFAF3;
+  }
+
+  select {
+      height: 45px;
+      background-color: #FFFAF3;
+      border: 1px solid #C4A88F;
+      border-radius: 5px;
+      padding: 5px;
+  }
 }
 
 .comida-container {
-  /* Estilos para el contenedor de la lista */
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  gap: 2.5vw;
+  justify-content: center;
+  margin-top: 2vw;
+
+  .card {
+      width: 19vw;
+      height: 36vh;
+      background-color: #FFFAF3;
+      padding: 12px;
+      border-radius: 12px;
+      border-color: #C4A88F;
+      border-width: 1px;
+      border-style: solid;
+
+      .categoria {
+          font-size: 0.85rem;
+          color: #AE583B;
+          font-weight: 900;
+      }
+
+      .ingredientes {
+          margin-left: 2vw;
+          margin-top: 8px;
+      }
+
+      .provincia {
+          font-weight: 600;
+      }
+  }
 }
+
+.addFood {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+
+  .formcontainer {
+      border-radius: 10px;
+      display: flex;
+      width: 34vw;
+      justify-content: center;
+      padding: 25px;
+      background-color: #E5C8AC;
+      align-items: center;
+
+      label {
+          font-size: 1.3rem;
+      }
+
+      input, select {
+          font-size: 1.1rem;
+          padding: 5px;
+          background-color: #FFAAF3;
+          border: 1px solid #C4A88F;
+          border-radius: 5px;
+          margin-bottom: 8px;
+      }
+
+      .submit {
+          display: block;
+          margin: 0 auto;
+          margin-top: 20px;
+          padding: 12px;
+          font-size: 1.2rem;
+          background-color: #994A32;
+          border-style: none;
+          border-radius: 6px;
+          color: white;
+      }
+  }
+}
+
+
+

@@ -3,22 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Comidas Argentinas</title> 
-    <link rel="stylesheet" href="style.css"> 
+    <title>Comidas Argentinas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
       <!-- Para filtros y navegacion -->
+      <input type="text" placeholder="Busca algo..." id="searchBar" aria-label="Buscar comidas">
+      <select id="filtroProvincia" aria-label="Filtrar por provincia">
+        <option value="">Todas las provincias</option>
+        <option value="Buenos Aires">Buenos Aires</option>
+        <option value="Catamarca">Catamarca</option>
+        <option value="Chaco">Chaco</option>
+        <option value="Chubut">Chubut</option>
+        <option value="Córdoba">Córdoba</option>
+        <option value="Corrientes">Corrientes</option>
+        <option value="Entre Ríos">Entre Ríos</option>
+        <option value="Formosa">Formosa</option>
+        <option value="Jujuy">Jujuy</option>
+        <option value="La Pampa">La Pampa</option>
+        <option value="La Rioja">La Rioja</option>
+        <option value="Mendoza">Mendoza</option>
+        <option value="Misiones">Misiones</option>
+        <option value="Neuquén">Neuquén</option>
+        <option value="Río Negro">Río Negro</option>
+        <option value="Salta">Salta</option>
+        <option value="San Juan">San Juan</option>
+        <option value="San Luis">San Luis</option>
+        <option value="Santa Cruz">Santa Cruz</option>
+        <option value="Santa Fe">Santa Fe</option>
+        <option value="Santiago del Estero">Santiago del Estero</option>
+        <option value="Tierra del Fuego">Tierra del Fuego</option>
+        <option value="Tucumán">Tucumán</option>
+        <optgroup label="Regiones">
+          <option value="Patagonia">Patagonia</option>
+        </optgroup>
+      </select>
+      <select id="filtroCategoria" aria-label="Filtrar por categoría">
+        <option value="">Todas las categorías</option>
+        <option value="Ensalada">Ensalada</option>
+        <option value="Frito">Frito</option>
+        <option value="Guiso">Guiso</option>
+        <option value="Horno">Horno</option>
+        <option value="Panadería">Panadería</option>
+        <option value="Parrilla">Parrilla</option>
+        <option value="Pasta">Pasta</option>
+        <option value="Postre">Postre</option>
+        <option value="Salteado">Salteado</option>
+      </select>
     </header>
-
     <main class="comida-container" id="comidaContainer">
         <!-- Contenido Dinamico -->
-    </main>     
-
+    </main>
     <section class="addFood">
       <!-- Para el form para agregar comida -->
+      <article class="formcontainer">
+        <form id="agregarComida">
+          <div class="con">
+            <label for="nombre">Nombre de la comida</label> <br>
+            <input type="text" placeholder="Nombre de la comida" name="nombre" id="nombre" required>
+          </div>
+          <div class="con">
+            <label for="categoria">Categoría</label> <br>
+            <input type="text" placeholder="Categoría" name="categoria" id="categoria" required>
+          </div>
+          <div class="con">
+            <label for="provincia">Provincia</label> <br>
+            <select name="provincia" id="provincia" required>
+              <option value="" disabled selected>Selecciona una provincia...</option>
+              <option value="Buenos Aires">Buenos Aires</option>
+              <option value="Catamarca">Catamarca</option>
+              <option value="Chaco">Chaco</option>
+              <option value="Chubut">Chubut</option>
+              <option value="Córdoba">Córdoba</option>
+              <option value="Corrientes">Corrientes</option>
+              <option value="Entre Ríos">Entre Ríos</option>
+              <option value="Formosa">Formosa</option>
+              <option value="Jujuy">Jujuy</option>
+              <option value="La Pampa">La Pampa</option>
+              <option value="La Rioja">La Rioja</option>
+              <option value="Mendoza">Mendoza</option>
+              <option value="Misiones">Misiones</option>
+              <option value="Neuquén">Neuquén</option>
+              <option value="Río Negro">Río Negro</option>
+              <option value="Salta">Salta</option>
+              <option value="San Juan">San Juan</option>
+              <option value="San Luis">San Luis</option>
+              <option value="Santa Cruz">Santa Cruz</option>
+              <option value="Santa Fe">Santa Fe</option>
+              <option value="Santiago del Estero">Santiago del Estero</option>
+              <option value="Tierra del Fuego">Tierra del Fuego</option>
+              <option value="Tucumán">Tucumán</option>
+            </select>
+          </div>
+          <div class="con">
+            <label for="ingredientes">Ingredientes</label> <br>
+            <div class="contenedor-ingredientes">
+              <input class="ingrediente" type="text" placeholder="Ingrediente" name="ingredientes" id="ingredientes" required>
+            </div>
+            <button type="button" id="agregarIngrediente">Agregar ingrediente</button>
+          </div>
+          <div class="con">
+            <button type="submit" class="submit">Agregar comida</button>
+          </div>
+        </form>
+     </article>
     </section>
-
     <script type="module" src="./main.js"></script>
 </body>
 </html>
